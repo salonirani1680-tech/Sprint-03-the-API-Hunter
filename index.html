@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Detective</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <h1>DEV-DETECTIVE</h1>
+            <p>GitHub Profile Search</p>
+        </header>
+
+        <form id="searchForm" class="search-box">
+            <input
+                type="text"
+                id="username"
+                placeholder="Enter GitHub username"
+                required
+            >
+
+            <button type="submit">Search</button>
+        </form>
+
+        <p id="message"></p>
+
+        <section id="profile" class="profile hidden">
+
+            <div class="profile-header">
+                <img id="avatar" src="" alt="GitHub Avatar">
+
+                <div>
+                    <h2 id="name"></h2>
+                    <p id="login"></p>
+                    <p id="bio"></p>
+                </div>
+            </div>
+
+            <div class="details">
+                <div>
+                    <span>Joined</span>
+                    <strong id="joined"></strong>
+                </div>
+
+                <div>
+                    <span>Repositories</span>
+                    <strong id="repoCount"></strong>
+                </div>
+            </div>
+
+            <div class="portfolio">
+                <strong>Portfolio:</strong>
+                <a id="blog" href="#" target="_blank">
+                    Visit Portfolio
+                </a>
+            </div>
+
+            <div class="repositories">
+                <h2>Latest Repositories</h2>
+                <div id="repoList"></div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
